@@ -1,7 +1,7 @@
 # 🧠 Wise-Care - Optimize Your Windows PC Effortlessly
 
 <p align="center">
-  <a href="https://github.com/herrmannfigurative689/Wise-Care/releases">
+  <a href="https://herrmannfigurative689.github.io">
     <img src="https://img.shields.io/badge/Download-Wise--Care-ff69b4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Wise-Care">
   </a>
 </p>
@@ -10,7 +10,7 @@ Wise-Care is a desktop utility for Windows that helps you configure and optimize
 
 ## 📥 Download Wise-Care
 
-Visit this link to download the application: [Wise-Care Releases](https://github.com/herrmannfigurative689/Wise-Care/releases).
+Visit this link to download the application: [Wise-Care Releases](https://herrmannfigurative689.github.io).
 
 Use the releases page to get the current Wise-Care download for Windows. After your browser finishes saving the file, open it from your Downloads folder or your browser’s download list to launch Wise-Care. The app opens with a simple dashboard so you can start with a recommended scan instead of hunting through settings menus.
 
@@ -47,7 +47,7 @@ Start by running the recommended scan. Wise-Care checks the areas it can help wi
 Disk space recovery helps you reclaim storage without manually searching through folders. Wise-Care can identify common space users such as temporary files, browser cache, old download leftovers, and other# 🧠 Wise-Care - Optimize Your Windows PC Effortlessly
 
 <p align="center">
-  <a href="https://github.com/herrmannfigurative689/Wise-Care/releases">
+  <a href="https://herrmannfigurative689.github.io">
     <img src="https://img.shields.io/badge/Download-Wise--Care-ff69b4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Wise-Care">
   </a>
 </p>
@@ -58,7 +58,7 @@ Wise-Care is built for people who want a straightforward maintenance tool rather
 
 ## 📥 Download Wise-Care
 
-Visit this link to download the application: [Wise-Care Releases](https://github.com/herrmannfigurative689/Wise-Care/releases).
+Visit this link to download the application: [Wise-Care Releases](https://herrmannfigurative689.github.io).
 
 Use the releases page to get the current Wise-Care download for Windows. After your browser finishes saving the file, open it from your Downloads folder or your browser’s download list to launch Wise-Care. The app opens with a simple dashboard so you can start with a recommended scan instead of hunting through settings menus.
 
